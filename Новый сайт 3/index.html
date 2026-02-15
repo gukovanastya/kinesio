@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    
+    <!-- SEO мета-теги -->
+    <title>Физическая реабилитация | Прикладная кинезиология | P-DTR</title>
+    <meta name="description" content="Персональный сайт специалиста по физической реабилитации, прикладной кинезиологии и методике P-DTR. Запись на приём.">
+    <meta name="keywords" content="кинезиолог, физическая реабилитация, P-DTR, прикладная кинезиология, ЛФК, кинезитерапия">
+    <meta name="author" content="Гуков Артём Сергеевич">
+    
+    <!-- Open Graph для соцсетей -->
+    <meta property="og:title" content="Физическая реабилитация | Прикладная кинезиология">
+    <meta property="og:description" content="Персональный сайт специалиста">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="img/about-photo.jpg">
+    
+    <!-- Favicon (можно добавить позже) -->
+    <!-- <link rel="icon" type="image/x-icon" href="img/favicon.ico"> -->
+    
+    <!-- Подключение стилей -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Подключение Font Awesome для иконок -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- ШАПКА СЛАЙДЕРА С КНОПКОЙ ЗАПИСАТЬСЯ -->
+    <header class="hero" id="hero">
+        <div class="hero-slider" id="heroSlider">
+            <!-- Слайд 1 -->
+            <div class="slide active">
+                <!-- Изображение берется из папки img -->
+                <img src="img/hero-bg-1.jpg" alt="Физическая реабилитация" class="slide-bg" loading="lazy">
+                <div class="slide-content">
+                    <h1>Физическая реабилитация</h1>
+                    <p>Восстановление после травм и операций</p>
+                </div>
+            </div>
+            <!-- Слайд 2 -->
+            <div class="slide">
+                <img src="img/hero-bg-2.jpg" alt="Прикладная кинезиология" class="slide-bg" loading="lazy">
+                <div class="slide-content">
+                    <h2>Прикладная кинезиология</h2>
+                    <p>Поиск и устранение причин боли</p>
+                </div>
+            </div>
+            <!-- Слайд 3 -->
+            <div class="slide">
+                <img src="img/hero-bg-3.jpg" alt="P-DTR методика" class="slide-bg" loading="lazy">
+                <div class="slide-content">
+                    <h2>Методика P-DTR</h2>
+                    <p>Нейро-мышечная реабилитация</p>
+                </div>
+            </div>
+            
+            <!-- Кнопка записи поверх слайдера -->
+            <button class="btn btn-primary hero-btn" onclick="openModal()">Записаться на приём</button>
+            
+            <!-- Элементы управления слайдером -->
+            <button class="slider-btn prev" onclick="changeSlide(-1)">❮</button>
+            <button class="slider-btn next" onclick="changeSlide(1)">❯</button>
+            
+            <!-- Индикаторы слайдов -->
+            <div class="slider-dots">
+                <span class="dot active" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- НАВИГАЦИОННОЕ МЕНЮ (фиксируется при скролле) -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#hero">Навигация</a>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <!-- Якорные ссылки на разделы -->
+                <li><a href="#hero" class="nav-link active">Главная</a></li>
+                <li><a href="#about" class="nav-link">Обо мне</a></li>
+                <li><a href="#method" class="nav-link">О методе</a></li>
+                <li><a href="#problems" class="nav-link">С чем обращаются</a></li>
+                <li><a href="#blog" class="nav-link">Кинезиоблог</a></li>
+                <li><a href="#pricing" class="nav-link">Стоимость</a></li>
+                <li><a href="#contacts" class="nav-link">Контакты</a></li>
+            </ul>
+            <!-- Бургер-меню для мобильных -->
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ОСНОВНОЙ КОНТЕНТ -->
+    <main>
+        <!-- СЕКЦИЯ "ОБО МНЕ" -->
+        <section id="about" class="section about">
+            <div class="container">
+                <h2 class="section-title">Обо мне</h2>
+                <div class="about-content">
+                    <!-- Фото из папки img -->
+                    <div class="about-image">
+                        <img src="img/about-photo.jpg" alt="Специалист по кинезиологии" loading="lazy">
+                    </div>
+                    <div class="about-text">
+                        <h3>Гуков Артём Сергеевич</h3>
+                        <p class="specialization">Специалист по физической реабилитации, прикладной кинезиолог</p>
+                        <div class="description">
+                            <p>Дипломированный специалист с опытом работы более 10 лет</p>
+                            <p>С отличием КГУФКСиТ, факультет «физкультурно-оздоровительных технологии»</p>
+                            <p>Специалист по кинезиотейпированию «K-Taping»</p>
+                            <p>Курсы массажа ДПО «Дорсал-Юг»</p>
+                            <p>Семинары Академии Прикладной Кинезиологии Васильевой</p>
+                            <p>Семинары института остеопатии Барраля</p>
+                            <p>Мануальная терапия концепции Mulligan</p>
+                            <p>Школа практической остеопатии</p>
+                            <p>Институт Клинической Прикладной Кинезиологии</p>
+                            <p>Институт функциональной неврологии им. Хосе Паломара. Обучение методике P-DTR</p>
+                            <p>Национальный институт инновационных технологий. Специалист по физической реабилитации</p>
+                        </div>
+                        <!-- Кнопка для открытия лайтбокса с сертификатами -->
+                        <button class="btn btn-secondary" onclick="openLightbox()">Посмотреть сертификаты</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ "О МЕТОДЕ" -->
+        <section id="method" class="section method">
+            <div class="container">
+                <h2 class="section-title">О методе</h2>
+                <div class="method-grid">
+                    <!-- Карточка метода: Прикладная кинезиология + P-DTR -->
+                    <div class="method-card">
+                        <div class="method-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>Прикладная кинезиология. Методика P-DTR</h3>
+                        <p><b>Прикладная кинезиология и метод P-DTR</b> – это метод диагностики, с помощью которого можно определить причины нарушения адаптационных возможностей нервной системы и подобрать оптимальные средства их восстановления.</p>
+                        <!-- КНОПКА УЗНАТЬ БОЛЬШЕ: путь будет добавлен позже для новой страницы -->
+                        <a href="#" class="btn btn-secondary method-btn">Узнать больше</a>
+                    </div>
+                    
+                    <!-- Карточка метода: Кинезитерапия. ЛФК -->
+                    <div class="method-card">
+                        <div class="method-icon">
+                            <i class="fas fa-dumbbell"></i>
+                        </div>
+                        <h3>Кинезитерапия. ЛФК</h3>
+                        <p><b>Кинезитерапия</b> – это методика немедикаментозного восстановления функции опорно-двигательного аппарата при помощи выполнения индивидуально подобранного комплекса физических упражнений.</p>
+                        <ul class="method-list">
+                            <li>Эффективна при грыжах и протрузиях в позвоночнике</li>
+                            <li>Способствует улучшению осанки</li>
+                            <li>Улучшает подвижность суставов и координацию движений</li>
+                            <li>Отличная профилактика возрастных изменений опорно-двигательного аппарата</li>
+                        </ul>
+                        <!-- КНОПКА УЗНАТЬ БОЛЬШЕ: путь будет добавлен позже для новой страницы -->
+                        <a href="#" class="btn btn-secondary method-btn">Узнать больше</a>
+                    </div>
+                    
+                    <!-- Карточка метода: Кинезиотренинг -->
+                    <div class="method-card">
+                        <div class="method-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h3>Кинезиотренинг</h3>
+                        <p><b>Кинезиотренинг</b> – вид тренировок, направленный на комплексное развитие физических качеств и формирование правильных паттернов движений для профилактики проблем опорно-двигательного аппарата. Отлично подойдёт для тех, кто хочет начать тренироваться безопасно для своего здоровья и с учётом индивидуальных особенностей организма.</p>
+                        <!-- КНОПКА УЗНАТЬ БОЛЬШЕ: путь будет добавлен позже для новой страницы -->
+                        <a href="#" class="btn btn-secondary method-btn">Узнать больше</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== СЕКЦИЯ "С ЧЕМ МОЖНО ОБРАТИТЬСЯ" ===== -->
+        <section id="problems" class="section problems">
+            <div class="container">
+                <h2 class="section-title">С чем можно обратиться</h2>
+                <div class="problems-content">
+                    <div class="problems-list">
+                        <ul class="problems-items">
+                            <li><i class="fas fa-check-circle"></i> Боли в мышцах и суставах</li>
+                            <li><i class="fas fa-check-circle"></i> Боли после спортивных нагрузок</li>
+                            <li><i class="fas fa-check-circle"></i> Нарушения осанки</li>
+                            <li><i class="fas fa-check-circle"></i> Восстановление после травм и операций</li>
+                            <li><i class="fas fa-check-circle"></i> Головные боли</li>
+                            <li><i class="fas fa-check-circle"></i> Проблемы височно-нижнечелюстного сустава</li>
+                            <li><i class="fas fa-check-circle"></i> Восстановление после естественных родов и кесарева сечения</li>
+                            <li><i class="fas fa-check-circle"></i> Боли при грыжах и протрузиях МПД</li>
+                            <li><i class="fas fa-check-circle"></i> Расстройства пищеварения</li>
+                            <li><i class="fas fa-check-circle"></i> Психосоматические боли</li>
+                            <li><i class="fas fa-check-circle"></i> Панические атаки</li>
+                            <li><i class="fas fa-check-circle"></i> Эмоциональная нестабильность и т.д.</li>
+                        </ul>
+                    </div>
+                    <div class="problems-image">
+                        <!-- Изображение для секции (добавьте файл в папку img) -->
+                        <img src="img/problems-illustration.jpg" alt="С чем я помогаю" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ "КИНЕЗИОБЛОГ" -->
+        <section id="blog" class="section blog">
+            <div class="container">
+                <h2 class="section-title">Кинезиоблог</h2>
+                <div class="video-grid">
+                    <!-- Карточка видео 1 -->
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <!-- ЗАМЕНА ССЫЛКИ ВИДЕО: видео про прикладную кинезиологию и P-DTR -->
+                            <iframe class="video-player" src="https://vkvideo.ru/video_ext.php?oid=-222305942&id=456239040&hash=c64771b167fbca56c1" 
+                                    title="Про прикладную кинезиологию и метод P-DTR" frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                    allowfullscreen loading="lazy">
+                            </iframe>
+                        </div>
+                        <!-- ОПИСАНИЕ ВИДЕО -->
+                        <div class="video-description">
+                            <h3><b>Про прикладную кинезиологию и метод P-DTR</b></h3>
+                            <p>Это видео для тех, кто хочет разобраться как работает этот метод. Рассказываю схематично, не сильно углубляясь в неврологию, чтобы было понятнее широкому кругу слушателей.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Карточка видео 2 -->
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <!-- ЗАМЕНА ССЫЛКИ ВИДЕО: видео про травмирующие факторы -->
+                            <iframe class="video-player" src="https://vkvideo.ru/video_ext.php?oid=-222305942&id=456239038&hash=efbfd53b476d409f5e" 
+                                    title="Про травмирующие факторы" frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                    allowfullscreen loading="lazy">
+                            </iframe>
+                        </div>
+                        <!-- ОПИСАНИЕ ВИДЕО -->
+                        <div class="video-description">
+                            <h3><b>Про травмирующие факторы</b></h3>
+                            <p>В видео рассказываю о причинно-следственной связи между различными травмирующими факторами (нагрузки на нервную систему) и формированием симптомов.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Карточка видео 3 -->
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <!-- ЗАМЕНА ССЫЛКИ ВИДЕО: видео про ВНЧС -->
+                            <iframe class="video-player" src="https://vkvideo.ru/video_ext.php?oid=-222305942&id=456239039&hash=30e2c33410d8c1b1dc" 
+                                    title="Способы коррекции проблем ВНЧС" frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                    allowfullscreen loading="lazy">
+                            </iframe>
+                        </div>
+                        <!-- ОПИСАНИЕ ВИДЕО -->
+                        <div class="video-description">
+                            <h3><b>Способы коррекции проблем ВНЧС</b></h3>
+                            <p>В этом видео разберём способы самопомощи при дисфункции височно-нижнечелюстного сустава. Видео будет полезно тем, у кого есть щелчок в суставе при открытии и закрытии рта, страдающим головной болью и другими проблемами стоматогностической системы.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Карточка видео 4 -->
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <!-- ЗАМЕНА ССЫЛКИ ВИДЕО: видео про послеоперационные рубцы -->
+                            <iframe class="video-player" src="https://vkvideo.ru/video_ext.php?oid=-222305942&id=456239044&hash=212e7fff628ff005b2" 
+                                    title="Послеоперационные рубцы. Их влияние и как с ними работать" frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                    allowfullscreen loading="lazy">
+                            </iframe>
+                        </div>
+                        <!-- ОПИСАНИЕ ВИДЕО -->
+                        <div class="video-description">
+                            <h3><b>Послеоперационные рубцы. Их влияние и как с ними работать</b></h3>
+                            <p>Видео про влияние рубцово-спаечного процесса на опорно-двигательный аппарат. Разбираем механизм воздействия и приёмы самопомощи.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Карточка видео 5 - можно добавить позже -->
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <!-- ЗАМЕНА ССЫЛКИ ВИДЕО: добавьте ссылку на видео -->
+                            <iframe class="video-player" src="https://www.youtube.com/embed/example5" 
+                                    title="Видео 5" frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                    allowfullscreen loading="lazy">
+                            </iframe>
+                        </div>
+                        <!-- ОПИСАНИЕ ВИДЕО -->
+                        <div class="video-description">
+                            <h3>Название видео 5</h3>
+                            <p>Описание видео будет добавлено позже.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Карточка видео 6 - можно добавить позже -->
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <!-- ЗАМЕНА ССЫЛКИ ВИДЕО: добавьте ссылку на видео -->
+                            <iframe class="video-player" src="https://www.youtube.com/embed/example6" 
+                                    title="Видео 6" frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                    allowfullscreen loading="lazy">
+                            </iframe>
+                        </div>
+                        <!-- ОПИСАНИЕ ВИДЕО -->
+                        <div class="video-description">
+                            <h3>Название видео 6</h3>
+                            <p>Описание видео будет добавлено позже.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ "СТОИМОСТЬ" -->
+        <section id="pricing" class="section pricing">
+            <div class="container">
+                <h2 class="section-title">Стоимость услуг</h2>
+                <div class="pricing-grid">
+                    <!-- Блок 1: Приём кинезиолога -->
+                    <div class="pricing-card featured">
+                        <div class="pricing-header">
+                            <h3>Приём прикладного кинезиолога</h3>
+                        </div>
+                        <div class="pricing-body">
+                            <div class="price">4000 ₽</div>
+                            <div class="price-duration">Время приёма: 1-1.5 часа</div>
+                            <ul class="price-features">
+                                <li>Мышечное тестирование и диагностика</li>
+                                <li>Поиск причин дисфункций и их устранение</li>
+                                <li>Индивидуальные рекомендации и комплекс упражнений</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Блок 2: Кинезитерапия, ЛФК -->
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3>Кинезитерапия. ЛФК</h3>
+                        </div>
+                        <div class="pricing-body">
+                            <div class="price">2000 ₽</div>
+                            <div class="price-duration">Время занятия: 1 час</div>
+                            <ul class="price-features">
+                                <li>Работа по индивидуальной программе</li>
+                                <li>Контроль техники выполнения упражнений</li>
+                                <li>Обучение и подготовка к самостоятельной работе</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Блок 3: Кинезиотренинг -->
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3>Кинезиотренинг</h3>
+                        </div>
+                        <div class="pricing-body">
+                            <div class="price">2000 ₽</div>
+                            <div class="price-duration">Время занятия: 1 час</div>
+                            <ul class="price-features">
+                                <li>Разработка индивидуальной программы</li>
+                                <li>Постановка и контроль правильной техники</li>
+                                <li>Формирование оптимальных паттернов движения</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ "КОНТАКТЫ" -->
+        <section id="contacts" class="section contacts">
+            <div class="container">
+                <h2 class="section-title">Контакты</h2>
+                <div class="contacts-grid">
+                    <!-- Контактная информация -->
+                    <div class="contact-info">
+                        <h3>Свяжитесь со мной</h3>
+                        
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong>Адрес:</strong>
+                                <p>г. Краснодар ул. Заполярная 35к6</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <strong>Телефон:</strong>
+                                <p><a href="tel:+791815583322">+7 (918) 155-83-322</a></p>
+                            </div>
+                        </div>
+                       
+                        <div class="info-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <strong>Режим работы:</strong>
+                                <p>По предварительной записи</p>
+                                <p>Пн-Сб: 9:00 - 20:00</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Кнопка для открытия модального окна с формой -->
+                        <button class="btn btn-primary" onclick="openModal()">Записаться на приём</button>
+                    </div>
+                    
+                    <!-- Карта -->
+                    <div class="map-container">
+                        <iframe src="https://yandex.ru/map-widget/v1/?z=12&ol=biz&oid=105456995169" 
+                                width="100%" 
+                                height="100%" 
+                                frameborder="0"
+                                title="Карта проезда"
+                                loading="lazy"
+                                style="border:0; min-height: 400px;">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ПОДВАЛ САЙТА -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-copyright">
+                    <p>&copy; 2026 ИНН: 230812803905 Гуков Артём Сергеевич</p>
+                    <p>Информация на сайте носит ознакомительный характер. Не является публичной офертой</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#" onclick="openPolicyModal(); return false;">Политика конфиденциальности</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- МОДАЛЬНОЕ ОКНО ДЛЯ ФОРМЫ ОБРАТНОЙ СВЯЗИ -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <h2>Записаться на приём</h2>
+            
+            <!-- ФОРМА ОБРАТНОЙ СВЯЗИ -->
+            <form id="contactForm" class="contact-form" action="send.php" method="POST">
+                <!-- Поле Имя -->
+                <div class="form-group">
+                    <label for="name">Имя <span class="required">*</span></label>
+                    <input type="text" id="name" name="name" 
+                           placeholder="Введите имя" 
+                           pattern="[А-Яа-яЁё\s\-]+" 
+                           title="Только русские буквы, пробелы и дефисы" 
+                           maxlength="50" 
+                           required>
+                    <div class="error-message" id="name-error"></div>
+                </div>
+                
+                <!-- Поле Телефон -->
+                <div class="form-group">
+                    <label for="phone">Телефон <span class="required">*</span></label>
+                    <input type="tel" id="phone" name="phone" 
+                           placeholder="+7 (999) 123-45-67"
+                           maxlength="11" 
+                           required>
+                    <div class="error-message" id="phone-error"></div>
+                    <small class="hint">Формат: +7XXXXXXXXXX или 8XXXXXXXXXX (11 цифр)</small>
+                </div>
+                
+                <!-- Honeypot поле для защиты от спама (невидимо для людей) -->
+                <input type="text" name="honeypot" class="honeypot-field" tabindex="-1" autocomplete="off">
+                
+                <!-- Чекбокс согласия -->
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="policy" name="policy" required>
+                    <label for="policy">
+                        Я соглашаюсь с 
+                        <a href="#" onclick="openPolicyModal(); return false;">Политикой конфиденциальности</a>
+                        <span class="required">*</span>
+                    </label>
+                </div>
+                
+                <!-- Кнопка отправки -->
+                <button type="submit" class="btn btn-primary submit-btn">Отправить</button>
+                
+                <!-- Сообщение об успешной отправке -->
+                <div class="form-success" id="formSuccess" style="display: none;">
+                    Спасибо! Ваша заявка отправлена. Я свяжусь с вами в ближайшее время.
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- МОДАЛЬНОЕ ОКНО ДЛЯ ПОЛИТИКИ КОНФИДЕНЦИАЛЬНОСТИ -->
+    <div id="policyModal" class="modal">
+        <div class="modal-content policy-modal">
+            <span class="close-modal" onclick="closePolicyModal()">&times;</span>
+            <h2>Политика конфиденциальности</h2>
+            <div class="policy-content" id="policyContent">
+                <!-- Содержимое будет загружено из policy.txt через JS -->
+                <p>Загрузка...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ЛАЙТБОКС ДЛЯ СЕРТИФИКАТОВ -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox" onclick="closeLightbox()">&times;</span>
+        <div class="lightbox-content">
+            <div class="lightbox-slider">
+                <!-- Изображения сертификатов из папки img -->
+                <div class="lightbox-slide active">
+                    <img src="img/certificate1.jpg" alt="Сертификат 1" onclick="openZoom(this)">
+                </div>
+                <div class="lightbox-slide">
+                    <img src="img/certificate2.jpg" alt="Сертификат 2" onclick="openZoom(this)">
+                </div>
+                <div class="lightbox-slide">
+                    <img src="img/certificate3.jpg" alt="Сертификат 3" onclick="openZoom(this)">
+                </div>
+                <div class="lightbox-slide">
+                    <img src="img/certificate4.jpg" alt="Сертификат 4" onclick="openZoom(this)">
+                </div>
+            </div>
+            
+            <!-- Кнопки навигации -->
+            <button class="lightbox-btn prev" onclick="changeLightboxSlide(-1)">❮</button>
+            <button class="lightbox-btn next" onclick="changeLightboxSlide(1)">❯</button>
+            
+            <!-- Индикаторы -->
+            <div class="lightbox-dots">
+                <span class="dot active" onclick="currentLightboxSlide(1)"></span>
+                <span class="dot" onclick="currentLightboxSlide(2)"></span>
+                <span class="dot" onclick="currentLightboxSlide(3)"></span>
+                <span class="dot" onclick="currentLightboxSlide(4)"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- МОДАЛЬНОЕ ОКНО ДЛЯ ПРИБЛИЖЕНИЯ ИЗОБРАЖЕНИЯ -->
+    <div id="zoomModal" class="zoom-modal" onclick="closeZoom()">
+        <span class="close-zoom">&times;</span>
+        <img id="zoomedImage" src="" alt="Увеличенное изображение">
+    </div>
+
+    <!-- Подключение JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
